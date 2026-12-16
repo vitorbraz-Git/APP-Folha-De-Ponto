@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Folha de Ponto</string>
+    <string name="title_activity_main">Folha de Ponto</string>
+    <string name="package_name">com.folhadeponto.app</string>
+    <string name="custom_url_scheme">com.folhadeponto.app</string>
+</resources>

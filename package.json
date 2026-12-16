@@ -1,0 +1,17 @@
+{
+  "name": "folha-de-ponto-android",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Folha de Ponto — entrada, intervalo, saída, horas e diária",
+  "scripts": {
+    "sync": "cap sync android",
+    "open": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/core": "^8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0"
+  }
+}
